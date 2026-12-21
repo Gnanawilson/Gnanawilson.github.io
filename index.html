@@ -188,6 +188,18 @@
   .tilt:hover{border-color:rgba(184,145,47,.5)}
   .card:hover,.item:hover{box-shadow:0 18px 40px rgba(18,38,58,.10)}
   footer{border-top:1px solid var(--line)}
+
+  /* ===== PROJECT VISUALS ===== */
+  .visual{height:150px;border-radius:18px;margin-bottom:20px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+  .visual svg{width:150px;height:110px}
+  .grid .card:nth-child(1) .visual{height:210px}
+  .grid .card:nth-child(1) .visual svg{width:260px;height:160px}
+  .v-park{background:linear-gradient(140deg,#fdf3d7,#f7e8bd)}
+  .v-rent{background:linear-gradient(140deg,#e2f2ec,#cde9dd)}
+  .v-civic{background:linear-gradient(140deg,#e3ecfb,#cfdef8)}
+  .v-fit{background:linear-gradient(140deg,#fde8e0,#fbd9c8)}
+  .v-cloud{background:linear-gradient(140deg,#e8eaf6,#d5d9f2)}
+  .v-pet{background:linear-gradient(140deg,#fdeef4,#fbdce9)}
 </style>
 </head>
 <body>
@@ -271,6 +283,7 @@
     <div class="grid" id="projectGrid">
 
       <article class="card" data-cat="fullstack">
+        <div class="visual v-park" aria-hidden="true"><svg viewBox="0 0 200 140" fill="none" stroke="#12263a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><rect x="25" y="30" width="42" height="80" rx="8" stroke-dasharray="8 7"/><rect x="79" y="30" width="42" height="80" rx="8" fill="#b8912f" stroke="none"/><rect x="133" y="30" width="42" height="80" rx="8" stroke-dasharray="8 7"/><text x="100" y="82" font-size="34" font-weight="800" fill="#fff" stroke="none" text-anchor="middle" font-family="Inter,Arial">P</text><path d="M160 18 l-8 16 h10 l-8 16" stroke="#b8912f"/></svg></div>
         <div class="tag">Flagship · Final-year project</div>
         <h3>Smart Campus Parking &amp; EV Charging Management System</h3>
         <p><b>Problem:</b> Students and staff waste time circling campus for a parking spot, and EV chargers sit idle or blocked with no booking system.</p>
@@ -281,6 +294,7 @@
       </article>
 
       <article class="card" data-cat="mobile">
+        <div class="visual v-rent" aria-hidden="true"><svg viewBox="0 0 200 140" fill="none" stroke="#12263a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><rect x="70" y="12" width="60" height="116" rx="12" fill="#fff"/><path d="M70 34h60M84 56h32M84 74h32M84 92h20"/><circle cx="100" cy="116" r="4" fill="#12263a"/><path d="M40 46 l60-30 60 30" stroke="#0e7a5f"/><text x="100" y="70" font-size="0" fill="none">.</text></svg></div>
         <div class="tag">Mobile app · In development</div>
         <h3>RentBook — Landlord Rent Management App</h3>
         <p><b>Problem:</b> Small landlords in India track rent in paper notebooks — payments get missed, receipts are painful, reminders are manual.</p>
@@ -291,6 +305,7 @@
       </article>
 
       <article class="card" data-cat="mobile fullstack">
+        <div class="visual v-civic" aria-hidden="true"><svg viewBox="0 0 200 140" fill="none" stroke="#12263a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M100 122s-44-34-44-66a44 44 0 1 1 88 0c0 32-44 66-44 66z" fill="#fff"/><circle cx="100" cy="56" r="16" fill="#2f6fd0" stroke="none"/><path d="M28 122h144" stroke-dasharray="4 10"/></svg></div>
         <div class="tag">Mobile + Backend</div>
         <h3>CivicVoice — Civic Issue Reporting App</h3>
         <p><b>Problem:</b> Citizens see potholes, garbage and broken streetlights but have no easy way to report them to authorities.</p>
@@ -301,6 +316,7 @@
       </article>
 
       <article class="card" data-cat="fullstack">
+        <div class="visual v-fit" aria-hidden="true"><svg viewBox="0 0 200 140" fill="none" stroke="#12263a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M25 112 L65 76 L95 92 L135 44 L175 62" stroke="#d95f2b"/><circle cx="65" cy="76" r="7" fill="#fff"/><circle cx="135" cy="44" r="7" fill="#fff"/><path d="M25 124h150" stroke-dasharray="4 10"/><rect x="150" y="96" width="10" height="28" rx="4" fill="#12263a" stroke="none"/><rect x="166" y="88" width="10" height="36" rx="4" fill="#12263a" stroke="none"/></svg></div>
         <div class="tag">Web app</div>
         <h3>FitZone+ — Fitness Tracker</h3>
         <p><b>Problem:</b> As a competitive powerlifter, I wanted one place to track workouts and progress instead of scattered notes.</p>
@@ -311,6 +327,7 @@
       </article>
 
       <article class="card" data-cat="cloud">
+        <div class="visual v-cloud" aria-hidden="true"><svg viewBox="0 0 200 140" fill="none" stroke="#12263a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M62 102a26 26 0 1 1 6-51 34 34 0 0 1 64 8 24 24 0 0 1-4 43z" fill="#fff"/><path d="M100 58l20 8v16c0 14-9 22-20 27-11-5-20-13-20-27V66z" fill="#5b6ee1" stroke="none"/><path d="M91 82l7 7 12-13" stroke="#fff"/></svg></div>
         <div class="tag">Cloud security · AWS</div>
         <h3>CloudGuard — AWS Intrusion Detection</h3>
         <p><b>Problem:</b> Cloud servers face constant automated attacks, and small teams cannot watch logs around the clock.</p>
@@ -321,6 +338,7 @@
       </article>
 
       <article class="card" data-cat="fullstack">
+        <div class="visual v-pet" aria-hidden="true"><svg viewBox="0 0 200 140" fill="none" stroke="#12263a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="100" cy="92" r="30" fill="#fff"/><circle cx="58" cy="58" r="14" fill="#e58bb1" stroke="none"/><circle cx="86" cy="42" r="15" fill="#e58bb1" stroke="none"/><circle cx="116" cy="42" r="15" fill="#e58bb1" stroke="none"/><circle cx="142" cy="58" r="14" fill="#e58bb1" stroke="none"/><path d="M88 92h.1M112 92h.1" stroke-width="9"/></svg></div>
         <div class="tag">Full-stack</div>
         <h3>Pet Adoption Management System</h3>
         <p><b>Problem:</b> Shelters manage pet listings and adoption requests manually, so animals wait longer for homes.</p>
