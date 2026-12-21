@@ -110,6 +110,42 @@
     .grid,.list{grid-template-columns:1fr}
     .slots{grid-template-columns:repeat(4,1fr)}
   }
+
+  /* ===== BENTO GRID THEME ===== */
+  .wrap{max-width:1140px}
+  section{padding:40px 0 4px}
+  .hero{grid-template-columns:repeat(4,1fr);gap:16px;align-items:stretch;padding:36px 0 8px}
+  .hero>div:first-child{grid-column:span 3;background:linear-gradient(160deg,var(--card2),var(--card));
+    border:1px solid var(--line);border-radius:28px;padding:38px;box-shadow:0 24px 50px rgba(0,0,0,.35)}
+  .portrait{grid-column:span 1;width:100%;justify-self:stretch}
+  .portrait::before{inset:10px -10px -10px 10px;border-radius:28px}
+  .portrait-in{border-radius:28px;height:100%}
+  .portrait-in img{height:100%;object-fit:cover;object-position:top center}
+  .stats{gap:12px}
+  .stat{border-radius:20px;padding:16px 10px}
+  .demo{border-radius:28px;padding:30px}
+  .slot{border-radius:16px}
+  .grid{grid-template-columns:repeat(6,1fr);gap:16px}
+  .grid .card{grid-column:span 3;border-radius:26px;padding:28px}
+  .grid .card:nth-child(1){grid-column:span 4;background:linear-gradient(150deg,rgba(201,162,39,.20),var(--card) 60%)}
+  .grid .card:nth-child(2){grid-column:span 2}
+  .grid .card:nth-child(5){grid-column:span 2}
+  .grid .card:nth-child(6){grid-column:span 4}
+  .card:hover,.item:hover,.stat:hover{border-color:rgba(227,200,120,.55)}
+  .list{grid-template-columns:repeat(4,1fr);gap:16px}
+  .list .item{grid-column:span 2;border-radius:26px;padding:26px;transition:transform .15s,box-shadow .15s}
+  .list .item:hover{transform:translateY(-3px);box-shadow:0 18px 40px rgba(0,0,0,.4)}
+  .skills span{border-radius:18px;padding:14px 20px;background:linear-gradient(160deg,var(--card2),var(--card))}
+  .achieve{border-radius:28px;padding:30px}
+  .btn{border-radius:16px}
+  @media(max-width:820px){
+    .hero{grid-template-columns:1fr}
+    .hero>div:first-child{grid-column:span 1;padding:26px}
+    .portrait{grid-column:span 1;order:2;width:min(340px,100%);justify-self:center}
+    .portrait-in img{height:auto}
+    .grid,.list{grid-template-columns:1fr}
+    .grid .card,.grid .card:nth-child(n),.list .item{grid-column:span 1}
+  }
 </style>
 </head>
 <body>
