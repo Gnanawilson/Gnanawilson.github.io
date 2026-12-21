@@ -5,6 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Gnana Wilson T — Aspiring Software Engineer</title>
 <meta name="description" content="Portfolio of Gnana Wilson T, Integrated M.Tech CSE student at SKCET, Coimbatore. Java, React, Spring Boot, MySQL. 350+ LeetCode problems solved.">
+<meta property="og:title" content="Gnana Wilson T — Aspiring Software Engineer">
+<meta property="og:description" content="Integrated M.Tech CSE at SKCET, Coimbatore. Java, Spring Boot, React, MySQL. 350+ LeetCode problems solved. Open to SDE opportunities.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://gnanawilson.github.io/">
+<meta property="og:image" content="https://github.com/Gnanawilson.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Gnana Wilson T — Aspiring Software Engineer">
+<meta name="twitter:description" content="Java · Spring Boot · React · MySQL — 350+ LeetCode solved. Open to SDE opportunities.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -200,6 +208,19 @@
   .v-fit{background:linear-gradient(140deg,#fde8e0,#fbd9c8)}
   .v-cloud{background:linear-gradient(140deg,#e8eaf6,#d5d9f2)}
   .v-pet{background:linear-gradient(140deg,#fdeef4,#fbdce9)}
+
+  /* ===== HR IMPROVEMENTS ===== */
+  .proof{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:16px}
+  .proof div{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px 10px;text-align:center;box-shadow:0 10px 30px rgba(18,38,58,.06)}
+  .proof b{display:block;font-size:1.25rem;color:#12263a}
+  .proof span{font-size:.78rem;color:var(--muted)}
+  .avail{margin-top:16px;background:linear-gradient(92deg,#fdf6e0,#fff);border:1px solid rgba(154,123,36,.30);
+    border-radius:18px;padding:16px 20px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;font-weight:600;color:#12263a}
+  .avail .dot{width:10px;height:10px;border-radius:50%;background:#1a9e6b;box-shadow:0 0 0 4px rgba(26,158,107,.18)}
+  .avail a{margin-left:auto;font-weight:800}
+  .impact{background:#f7f9fc;border:1px solid var(--line);border-radius:14px;padding:12px 16px;font-size:.92rem;color:#12263a;margin:4px 0 6px}
+  .impact b{color:#9a7b24}
+  @media(max-width:820px){.proof{grid-template-columns:repeat(2,1fr)}.avail a{margin-left:0}}
 </style>
 </head>
 <body>
@@ -252,6 +273,16 @@
     </div>
   </div>
 
+
+  <div class="proof" aria-label="Proof of work">
+    <div><b>350+</b><span>LeetCode solved</span></div>
+    <div><b>Daily</b><span>GitHub contribution</span></div>
+    <div><b>6</b><span>Projects on GitHub</span></div>
+    <div><b>4</b><span>Certifications</span></div>
+    <div><b>8/10</b><span>CGPA · SKCET</span></div>
+  </div>
+  <div class="avail"><span class="dot"></span> Open to SDE Internship &amp; placement opportunities · Coimbatore / Remote <a href="#demo">Try my live parking demo →</a></div>
+
   <!-- PARKING DEMO -->
   <section id="demo">
     <h2><span class="num">01</span>Try my flagship project</h2>
@@ -289,6 +320,7 @@
         <p><b>Problem:</b> Students and staff waste time circling campus for a parking spot, and EV chargers sit idle or blocked with no booking system.</p>
         <p><b>What I built:</b> ID login for students, staff and admin; live slot availability by zone; slot booking and EV charger booking with a Park+Charge bundle; QR pass check-in/out; payments, notifications, Green Points rewards and an admin dashboard.</p>
         <p><b>What I learned:</b> Designing role-based access, booking conflict handling, and building a PWA that works like a native app.</p>
+        <p class="impact"><b>Impact:</b> 3 user roles · live slot + EV charger booking · QR check-in/out · payments &amp; admin dashboard</p>
         <div class="tech"><span>React PWA</span><span>Spring Boot</span><span>MySQL</span><span>REST APIs</span></div>
         <a class="gh" href="https://github.com/Gnanawilson/smart-campus-parking-ev-charging" target="_blank" rel="noopener">View on GitHub →</a>
       </article>
@@ -300,6 +332,7 @@
         <p><b>Problem:</b> Small landlords in India track rent in paper notebooks — payments get missed, receipts are painful, reminders are manual.</p>
         <p><b>What I built:</b> An offline-first Android app to manage tenants, collect rent, generate HRA receipt text to share, and send WhatsApp rent reminders. Google Play launch planned January 2027.</p>
         <p><b>What I learned:</b> Offline-first data design with local storage, and designing a simple product for non-technical users.</p>
+        <p class="impact"><b>Impact:</b> Offline-first · tenants, rent collection, HRA receipts, WhatsApp reminders · Play Store launch planned Jan 2027</p>
         <div class="tech"><span>React Native</span><span>Expo</span><span>TypeScript</span><span>AsyncStorage</span></div>
         <a class="gh" href="https://github.com/Gnanawilson/rentbook-landlord-app" target="_blank" rel="noopener">View on GitHub →</a>
       </article>
@@ -311,6 +344,7 @@
         <p><b>Problem:</b> Citizens see potholes, garbage and broken streetlights but have no easy way to report them to authorities.</p>
         <p><b>What I built:</b> A mobile app to report civic issues with photos and descriptions, nearby-issue detection using the Haversine formula, and community voting so important issues rise to the top.</p>
         <p><b>What I learned:</b> Location-based logic, image handling, and connecting a mobile frontend to a Spring Boot REST backend.</p>
+        <p class="impact"><b>Impact:</b> Photo reports · Haversine nearby detection · community voting · Spring Boot REST backend</p>
         <div class="tech"><span>React Native</span><span>Expo</span><span>Spring Boot</span><span>MySQL</span></div>
         <a class="gh" href="https://github.com/Gnanawilson/civicapp" target="_blank" rel="noopener">View on GitHub →</a>
       </article>
@@ -322,6 +356,7 @@
         <p><b>Problem:</b> As a competitive powerlifter, I wanted one place to track workouts and progress instead of scattered notes.</p>
         <p><b>What I built:</b> A fitness tracking web app with workout logging and progress views, built with a modern TypeScript stack.</p>
         <p><b>What I learned:</b> Type-safe full-stack development with Next.js and Prisma ORM.</p>
+        <p class="impact"><b>Impact:</b> Workout logging + progress views · type-safe Next.js + Prisma stack</p>
         <div class="tech"><span>Next.js</span><span>TypeScript</span><span>Prisma</span></div>
         <a class="gh" href="https://github.com/Gnanawilson/FitZone-" target="_blank" rel="noopener">View on GitHub →</a>
       </article>
@@ -333,6 +368,7 @@
         <p><b>Problem:</b> Cloud servers face constant automated attacks, and small teams cannot watch logs around the clock.</p>
         <p><b>What I built:</b> An automated cloud intrusion detection and prevention system on AWS using Python to monitor and respond to suspicious activity.</p>
         <p><b>What I learned:</b> AWS services, log analysis, and automating security responses.</p>
+        <p class="impact"><b>Impact:</b> Automated AWS log monitoring · suspicious-activity detection &amp; response with Python</p>
         <div class="tech"><span>AWS</span><span>Python</span><span>Linux</span><span>Security</span></div>
         <a class="gh" href="https://github.com/Gnanawilson/cloudguard-aws-intrusion-detection" target="_blank" rel="noopener">View on GitHub →</a>
       </article>
@@ -344,6 +380,7 @@
         <p><b>Problem:</b> Shelters manage pet listings and adoption requests manually, so animals wait longer for homes.</p>
         <p><b>What I built:</b> A web system to list pets, manage adoption requests and connect adopters with shelters.</p>
         <p><b>What I learned:</b> CRUD design, database relationships and building clean admin flows.</p>
+        <p class="impact"><b>Impact:</b> Pet listings · adoption requests · adopter–shelter connection flows</p>
         <div class="tech"><span>React</span><span>Spring Boot</span><span>MySQL</span></div>
         <a class="gh" href="https://github.com/Gnanawilson/Pet_Adoption" target="_blank" rel="noopener">View on GitHub →</a>
       </article>
