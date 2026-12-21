@@ -453,7 +453,9 @@
     <h2><span class="num">07</span>Contact</h2>
     <p class="sub">Placement, internship or just to talk code — reach me here.</p>
     <div class="contact">
-      <a class="btn btn-primary" href="mailto:gnanawilsonthomas@gmail.com">Email me</a>
+      <a class="btn btn-primary" href="https://mail.google.com/mail/?view=cm&fs=1&to=gnanawilsonthomas@gmail.com&su=Opportunity%20for%20Gnana%20Wilson%20T" target="_blank" rel="noopener">Email me</a>
+      <button class="btn btn-ghost" type="button" onclick="copyEmail(this)" style="cursor:pointer;font-family:inherit">Copy email</button>
+      <span style="align-self:center;font-weight:600;color:#12263a">gnanawilsonthomas@gmail.com</span>
       <a class="btn btn-ghost" href="https://github.com/Gnanawilson" target="_blank" rel="noopener">GitHub</a>
       <a class="btn btn-ghost" href="https://leetcode.com/u/GNANA_WILSON" target="_blank" rel="noopener">LeetCode</a>
       <a class="btn btn-ghost" href="https://www.linkedin.com/in/gnana-wilson-2a449a290" target="_blank" rel="noopener">LinkedIn</a>
@@ -550,6 +552,15 @@ function openResume(download){
     el.addEventListener('mouseleave',function(){ el.style.transform=''; });
   });
 })();
+</script>
+
+<script>
+function copyEmail(btn){
+  var email='gnanawilsonthomas@gmail.com';
+  function done(){ var t=btn.textContent; btn.textContent='Copied!'; setTimeout(function(){btn.textContent=t;},1600); }
+  if(navigator.clipboard&&navigator.clipboard.writeText){ navigator.clipboard.writeText(email).then(done).catch(done); }
+  else{ var ta=document.createElement('textarea'); ta.value=email; document.body.appendChild(ta); ta.select(); try{document.execCommand('copy');}catch(e){} ta.remove(); done(); }
+}
 </script>
 </body>
 </html>
