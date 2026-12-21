@@ -161,6 +161,33 @@
   .tilt{transform-style:preserve-3d;will-change:transform;transition:transform .35s ease,border-color .2s}
   .tilt:hover{border-color:rgba(227,200,120,.45)}
   @media (prefers-reduced-motion: reduce){.tilt{transition:none}}
+
+  /* ===== WHITE THEME ===== */
+  :root{--text:#12263a;--muted:#5b6b7d;--line:rgba(18,38,58,.10)}
+  body{background:linear-gradient(180deg,#fbfaf7,#f4f6f9 55%,#fbfaf7);color:var(--text)}
+  header{background:rgba(255,255,255,.85);border-bottom:1px solid var(--line)}
+  .brand{color:#12263a}
+  .nav nav a{color:var(--muted)} .nav nav a:hover{color:#12263a}
+  h1,h2,.demo-head h3,.card h3,.item h3,.stat b,.counters b,.card p b,.achieve b{color:#12263a}
+  a{color:#9a7b24}
+  .hero>div:first-child,.demo,.card,.item,.stat,.achieve,.skills span{
+    background:#ffffff;border:1px solid var(--line);box-shadow:0 10px 30px rgba(18,38,58,.06)}
+  .grid .card:nth-child(1){background:linear-gradient(150deg,#fdf6e0,#ffffff 65%)}
+  .achieve{background:linear-gradient(150deg,#fdf6e0,#ffffff 70%)}
+  .eyebrow{border-color:rgba(154,123,36,.35);color:#9a7b24;background:#fdf6e0}
+  .btn-primary{background:linear-gradient(92deg,#b8912f,#e3c878);color:#1a1405;box-shadow:0 10px 24px rgba(184,145,47,.25)}
+  .btn-ghost{border:1px solid var(--line);color:#12263a;background:#ffffff}
+  .filter{background:#ffffff;color:var(--muted);border:1px solid var(--line)}
+  .filter.active{background:linear-gradient(92deg,#b8912f,#e3c878);color:#1a1405;border-color:transparent}
+  .tech span{color:#7a5f14;border:1px solid rgba(154,123,36,.25);background:#fdf6e0}
+  .card .tag,.item .hl{color:#9a7b24}
+  .slot{border:1.5px dashed rgba(154,123,36,.45);color:#7a5f14;background:#fdfaf0}
+  .slot.booked{background:linear-gradient(150deg,#e3c878,#b8912f);color:#1a1405;border-color:transparent}
+  .slot.taken{background:#eef1f5;color:#8a97a8;border-color:#dde3ea}
+  .portrait-in{border:1px solid var(--line);box-shadow:0 24px 48px rgba(18,38,58,.16)}
+  .tilt:hover{border-color:rgba(184,145,47,.5)}
+  .card:hover,.item:hover{box-shadow:0 18px 40px rgba(18,38,58,.10)}
+  footer{border-top:1px solid var(--line)}
 </style>
 </head>
 <body>
