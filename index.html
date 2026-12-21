@@ -146,6 +146,21 @@
     .grid,.list{grid-template-columns:1fr}
     .grid .card,.grid .card:nth-child(n),.list .item{grid-column:span 1}
   }
+
+  /* ===== MINIMALIST + 3D INTERACTIVE ===== */
+  body{background:linear-gradient(180deg,#081426,#0a1a2e 50%,#081426)}
+  .hero>div:first-child,.demo,.card,.item,.stat,.achieve,.skills span{
+    background:rgba(255,255,255,.025);border:1px solid rgba(255,255,255,.08);box-shadow:none}
+  .grid .card:nth-child(1){background:linear-gradient(150deg,rgba(201,162,39,.10),rgba(255,255,255,.02) 65%)}
+  .portrait::before{display:none}
+  .portrait-in{border:1px solid rgba(255,255,255,.12);box-shadow:0 24px 48px rgba(0,0,0,.45)}
+  .btn-primary{box-shadow:none}
+  .eyebrow{border-color:rgba(255,255,255,.14);color:var(--muted)}
+  section{padding:52px 0 4px}
+  .sub{margin-bottom:30px}
+  .tilt{transform-style:preserve-3d;will-change:transform;transition:transform .35s ease,border-color .2s}
+  .tilt:hover{border-color:rgba(227,200,120,.45)}
+  @media (prefers-reduced-motion: reduce){.tilt{transition:none}}
 </style>
 </head>
 <body>
@@ -434,6 +449,25 @@ function openResume(download){
   else{window.open(url,"_blank");}
   return false;
 }
+</script>
+
+<script>
+// ---- 3D tilt (desktop pointer only, respects reduced motion) ----
+(function(){
+  if(!window.matchMedia('(pointer:fine)').matches) return;
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var els=document.querySelectorAll('.card,.item,.stat,.demo,.portrait,.hero>div:first-child');
+  els.forEach(function(el){
+    el.classList.add('tilt');
+    var max = el.classList.contains('portrait') ? 9 : 5;
+    el.addEventListener('mousemove',function(e){
+      var r=el.getBoundingClientRect();
+      var x=(e.clientX-r.left)/r.width-.5, y=(e.clientY-r.top)/r.height-.5;
+      el.style.transform='perspective(900px) rotateY('+(x*max*2)+'deg) rotateX('+(-y*max*2)+'deg) translateY(-3px)';
+    });
+    el.addEventListener('mouseleave',function(){ el.style.transform=''; });
+  });
+})();
 </script>
 </body>
 </html>
