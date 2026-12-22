@@ -351,6 +351,20 @@
     .hero .portrait{grid-column:auto;order:2;width:min(220px,72vw);justify-self:center}
   }
   @media (prefers-reduced-motion: reduce){.hero::before,.hero::after{animation:none}}
+
+  /* ===== HERO LAYOUT FIX (explicit columns; auto track sized to 900px img) ===== */
+  .hero{grid-template-columns:minmax(0,1fr) 248px}
+  .hero>div:first-child{min-width:0}
+  .hero .portrait{width:248px;max-width:100%;min-width:0;justify-self:end}
+  .hero .portrait-in{width:100%}
+  .hero .portrait-in img{width:100%;max-width:100%}
+  .hero h1{overflow-wrap:normal}
+  .hero .stats{grid-template-columns:repeat(4,minmax(0,1fr))}
+  @media(max-width:820px){
+    .hero{grid-template-columns:minmax(0,1fr)}
+    .hero .portrait{width:min(220px,72vw);justify-self:center}
+    .hero .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  }
 </style>
 </head>
 <body>
