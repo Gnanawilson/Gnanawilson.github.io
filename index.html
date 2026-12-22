@@ -307,6 +307,23 @@
   .skills span:nth-child(6n+4){background:linear-gradient(92deg,#6d28d9,#a78bfa)}
   .skills span:nth-child(6n+5){background:linear-gradient(92deg,#be185d,#f472b6)}
   .skills span:nth-child(6n+6){background:linear-gradient(92deg,#c2410c,#fb923c)}
+  /* Freelance services */
+  .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .service-card{background:#fff;border:1px solid var(--line);border-top:5px solid #14b8a6;border-radius:26px;
+    padding:26px;box-shadow:0 10px 30px rgba(18,38,58,.06);transition:transform .15s,box-shadow .15s}
+  .service-card:hover{transform:translateY(-3px);box-shadow:0 18px 40px rgba(18,38,58,.10)}
+  .service-card:nth-child(2){border-top-color:#2563eb}.service-card:nth-child(3){border-top-color:#f59e0b}
+  .service-card:nth-child(4){border-top-color:#8b5cf6}.service-card:nth-child(5){border-top-color:#ec4899}
+  .service-card:nth-child(6){border-top-color:#f97316;background:linear-gradient(150deg,#ecfdf5,#eff6ff)}
+  .service-card .tag{font-size:.75rem;font-weight:800;letter-spacing:.12em;color:#0f766e;text-transform:uppercase}
+  .service-card h3{color:#12263a;font-size:1.15rem;margin:6px 0 10px}
+  .service-card p{color:var(--muted);font-size:.94rem;margin-bottom:12px}
+  .service-card ul{color:var(--muted);font-size:.92rem;padding-left:18px;margin-bottom:16px}
+  .service-price{color:#12263a;font-weight:800}
+  .service-note{margin-top:16px;background:linear-gradient(92deg,#ecfdf5,#eff6ff);border:1px solid rgba(20,184,166,.35);
+    border-radius:18px;padding:16px 20px;color:#12263a;font-weight:600}
+  @media(max-width:900px){.services-grid{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:620px){.services-grid{grid-template-columns:1fr}}
   /* Filters + contact */
   .filter.active{background:linear-gradient(92deg,#0f766e,#2563eb);color:#fff}
   #contact .btn-primary{background:linear-gradient(92deg,#2563eb,#7c3aed);color:#fff;box-shadow:0 12px 28px rgba(99,102,241,.32)}
@@ -403,6 +420,7 @@
     <div class="brand">Gnana <span>Wilson</span> T</div>
     <nav>
       <a href="#projects">Projects</a>
+      <a href="#services">Freelance Services</a>
       <a href="#education">Education</a>
       <a href="#skills">Skills</a>
       <a href="#achievements">Achievements</a>
@@ -565,9 +583,85 @@
     </div>
   </section>
 
+  <!-- FREELANCE SERVICES -->
+  <section id="services">
+    <h2><span class="num">03</span>Freelance Services</h2>
+    <p class="sub">I build simple, mobile-friendly websites and small web apps for local businesses,
+    students and creators — with clear pricing, WhatsApp contact and an easy enquiry flow.</p>
+    <div class="services-grid">
+      <article class="service-card">
+        <span class="tag">For local businesses</span>
+        <h3>Business Landing Page</h3>
+        <p>For gyms, tuition centres, salons, restaurants and small shops.</p>
+        <ul>
+          <li>Services and price list</li>
+          <li>Photos and location</li>
+          <li>WhatsApp enquiry button</li>
+        </ul>
+        <p class="service-price">₹5,000–₹10,000</p>
+      </article>
+      <article class="service-card">
+        <span class="tag">Complete website</span>
+        <h3>Small Business Website</h3>
+        <p>A professional multi-page website that helps customers understand and contact your business.</p>
+        <ul>
+          <li>4–6 pages</li>
+          <li>Gallery and enquiry form</li>
+          <li>Basic Google search setup</li>
+        </ul>
+        <p class="service-price">₹10,000–₹25,000</p>
+      </article>
+      <article class="service-card">
+        <span class="tag">For individuals</span>
+        <h3>Portfolio Website</h3>
+        <p>For students, job seekers, trainers, photographers and creators.</p>
+        <ul>
+          <li>About, skills and projects</li>
+          <li>Resume download</li>
+          <li>Email and WhatsApp contact</li>
+        </ul>
+        <p class="service-price">₹5,000–₹12,000</p>
+      </article>
+      <article class="service-card">
+        <span class="tag">Custom tool</span>
+        <h3>Small Web App / Dashboard</h3>
+        <p>Simple tools for tracking, booking and day-to-day business work.</p>
+        <ul>
+          <li>Attendance or fee tracker</li>
+          <li>Booking system</li>
+          <li>Admin dashboard</li>
+        </ul>
+        <p class="service-price">₹25,000+ depending on scope</p>
+      </article>
+      <article class="service-card">
+        <span class="tag">Ongoing support</span>
+        <h3>Website Maintenance</h3>
+        <p>Small updates and basic support after your website goes live.</p>
+        <ul>
+          <li>Text and photo updates</li>
+          <li>Basic checks</li>
+          <li>Friendly support</li>
+        </ul>
+        <p class="service-price">₹1,000–₹3,000/month</p>
+      </article>
+      <article class="service-card">
+        <span class="tag">How it works</span>
+        <h3>Simple, Clear Process</h3>
+        <p>We first discuss your requirement and agree on the pages, features, price and delivery time in writing.</p>
+        <ul>
+          <li>Design preview before full build</li>
+          <li>50% advance to start</li>
+          <li>Final check before delivery</li>
+        </ul>
+        <p class="service-price">Limited small projects from January 2027</p>
+      </article>
+    </div>
+    <div class="service-note">Have a small website or app idea? Message me on WhatsApp or email with your business type and what you need. I will reply with the next step and a clear quote.</div>
+  </section>
+
   <!-- EDUCATION -->
   <section id="education">
-    <h2><span class="num">03</span>Education</h2>
+    <h2><span class="num">04</span>Education</h2>
     <p class="sub">From Tuticorin to Coimbatore — Tamil medium schooling, now engineering in English.</p>
     <div class="list">
       <div class="item">
@@ -585,7 +679,7 @@
 
   <!-- CERTIFICATIONS -->
   <section id="certifications">
-    <h2><span class="num">04</span>Certifications</h2>
+    <h2><span class="num">05</span>Certifications</h2>
     <p class="sub">Verified learning beyond the classroom.</p>
     <div class="list">
       <div class="item"><h3>Data Structures and Algorithms Using Java</h3><p>Infosys Springboard</p></div>
@@ -597,7 +691,7 @@
 
   <!-- SKILLS -->
   <section id="skills">
-    <h2><span class="num">05</span>Skills</h2>
+    <h2><span class="num">06</span>Skills</h2>
     <p class="sub">My placement toolkit — practised daily, not just listed.</p>
     <div class="skills">
       <span>Java</span><span>Python</span><span>C</span>
@@ -612,7 +706,7 @@
 
   <!-- ACHIEVEMENTS -->
   <section id="achievements">
-    <h2><span class="num">06</span>Achievements</h2>
+    <h2><span class="num">07</span>Achievements</h2>
     <p class="sub">Consistency is my superpower.</p>
     <div class="achieve">
       🏆 <b>Passionate LeetCode problem-solver — 362 problems solved (Easy 141 · Medium 180 · Hard 41), 100 Days Badge 2026, reaching 400+ by 17 January 2027.</b>
@@ -627,8 +721,8 @@
 
   <!-- CONTACT -->
   <section id="contact">
-    <h2><span class="num">07</span>Contact</h2>
-    <p class="sub">Placement, internship or just to talk code — reach me here.</p>
+    <h2><span class="num">08</span>Contact</h2>
+    <p class="sub">Placement, internship, freelance website work or just to talk code — reach me here.</p>
     <div class="contact">
       <a class="btn btn-primary" href="https://mail.google.com/mail/?view=cm&fs=1&to=gnanawilsonthomas@gmail.com&su=%5BFrom%20Portfolio%5D%20Opportunity%20for%20Gnana%20Wilson%20T" target="_blank" rel="noopener">Email me</a>
       <a class="btn btn-wa" href="https://api.whatsapp.com/send?phone=917339686730&text=%5BFrom%20Portfolio%5D%20Hi%20Wilson%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20connect." target="_blank" rel="noopener">WhatsApp me</a>
