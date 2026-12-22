@@ -411,6 +411,10 @@
   @media(max-width:820px){
     body::after{background-size:640px 455px;background-position:right top}
   }
+
+  /* Light correction: soften the white graph background so content stays the focus */
+  body::before{opacity:.42}
+  body::after{opacity:.36}
 </style>
 </head>
 <body>
