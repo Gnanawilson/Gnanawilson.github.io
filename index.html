@@ -171,7 +171,7 @@
   @media (prefers-reduced-motion: reduce){.tilt{transition:none}}
 
   /* ===== WHITE THEME ===== */
-  :root{--text:#12263a;--muted:#5b6b7d;--line:rgba(18,38,58,.10)}
+  :root{--text:#12263a;--muted:#42566b;--line:rgba(18,38,58,.10)}
   body{background:linear-gradient(180deg,#fbfaf7,#f4f6f9 55%,#fbfaf7);color:var(--text)}
   header{background:rgba(255,255,255,.85);border-bottom:1px solid var(--line)}
   .brand{color:#12263a}
@@ -412,9 +412,6 @@
     body::after{background-size:640px 455px;background-position:right top}
   }
 
-  /* Light correction: soften the white graph background so content stays the focus */
-  body::before{opacity:.42}
-  body::after{opacity:.36}
 </style>
 </head>
 <body>
