@@ -330,6 +330,27 @@
   @media(max-width:820px){
     .portrait{width:min(220px,72%)}
   }
+
+  /* ===== COHESIVE HERO PANEL (match Muse artifact) ===== */
+  .hero{position:relative;overflow:hidden;grid-template-columns:minmax(0,1fr) auto;gap:38px;
+    align-items:center;margin:36px 0 8px;padding:46px;border-radius:32px;color:#eef6ff;
+    background:linear-gradient(125deg,#081426 0%,#0b2a3f 45%,#0f4c4c 78%,#0f766e 130%);
+    box-shadow:0 30px 60px rgba(8,32,48,.35)}
+  .hero::before{content:"";position:absolute;inset:-40% -20% auto auto;width:520px;height:520px;border-radius:50%;
+    background:radial-gradient(circle,rgba(45,212,191,.35),transparent 65%);animation:glowFloat 9s ease-in-out infinite alternate;pointer-events:none}
+  .hero::after{content:"";position:absolute;left:-10%;right:-10%;bottom:-70px;height:130px;border-radius:50% 50% 0 0;
+    background:radial-gradient(closest-side,rgba(56,189,248,.28),transparent);animation:waveSlide 11s ease-in-out infinite alternate;pointer-events:none}
+  .hero>div:first-child{grid-column:auto;position:relative;z-index:1;background:transparent;border:none;
+    box-shadow:none;padding:0;overflow:visible}
+  .hero>div:first-child::before,.hero>div:first-child::after{display:none}
+  .hero .portrait{grid-column:auto;position:relative;z-index:1;width:min(248px,100%);
+    justify-self:end;align-self:center;order:0}
+  @media(max-width:820px){
+    .hero{grid-template-columns:1fr;gap:26px;margin-top:24px;padding:30px 24px}
+    .hero>div:first-child{grid-column:auto;padding:0}
+    .hero .portrait{grid-column:auto;order:2;width:min(220px,72vw);justify-self:center}
+  }
+  @media (prefers-reduced-motion: reduce){.hero::before,.hero::after{animation:none}}
 </style>
 </head>
 <body>
