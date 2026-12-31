@@ -11,7 +11,7 @@ for software engineering placement.
 - **Hero** — intro, photo, and my resume (view / download PDF)
 - **Interactive parking-slot demo** — a mini version of my flagship project, tap slots to book
 - **Projects** — Smart Campus Parking & EV Charging, RentBook, CivicVoice, FitZone+, CloudGuard, Pet Adoption
-- **Education, Certifications, Skills, Achievements** — including 350+ LeetCode problems solved
+- **Education, Certifications, Skills, Achievements** — including 400+ LeetCode problems solved
 
 ## Tech
 
